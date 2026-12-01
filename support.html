@@ -2,115 +2,13 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Support · Klaussy</title>
-  <meta name="description" content="How to get help with Klaussy Desktop, Klaussy Loop, klaussy review, and klaussy-agents.">
-  <link rel="icon" type="image/png" href="favicon.png">
-  <link rel="stylesheet" href="styles.css">
+  <title>Klaussy is now Maussian</title>
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://maussian.ai/support.html">
+  <meta http-equiv="refresh" content="0; url=https://maussian.ai/support.html">
+  <script>location.replace('https://maussian.ai/support.html' + location.search + location.hash);</script>
 </head>
 <body>
-
-<header class="nav">
-  <div class="container nav-inner">
-    <a class="brand" href="./">
-      <img class="brand-mark" src="brand-mark.png" alt="" />
-      <span class="brand-name">Klaussy</span>
-    </a>
-    <nav class="nav-links">
-      <a href="./#loop">Loop</a>
-      <a href="./#review">Review</a>
-      <a href="./#agents">Desktop</a>
-      <a href="./#features">Features</a>
-      <a href="./#enterprise">Enterprise</a>
-      <a href="./#faq">FAQ</a>
-      <a href="https://github.com/steph-dove/klaussy-desktop-feedback/issues/new/choose" target="_blank" rel="noopener">Feedback</a>
-    </nav>
-  </div>
-</header>
-
-<main>
-  <article class="doc">
-    <div class="container container-narrow">
-
-      <p class="doc-crumb"><a href="./">← Back to Klaussy</a></p>
-
-      <h1>Support</h1>
-      <p class="doc-meta">Klaussy Desktop · Klaussy Loop · klaussy review · klaussy-agents</p>
-
-      <h2>Getting help</h2>
-      <p>Email <a href="mailto:stephanie@klaussy.com">stephanie@klaussy.com</a>. Include your GitHub, GitLab, Bitbucket, or Azure DevOps account or organization name, and a link to the issue or pull request if your question is about a specific Klaussy Loop run or klaussy review.</p>
-      <p>Found a bug or have an idea? <a href="https://github.com/steph-dove/klaussy-desktop-feedback/issues/new/choose">Open an issue on GitHub</a>. It works for Klaussy Desktop, Klaussy Loop, klaussy review, and the <code>klaussy-agents</code> CLI, and you can see what others have reported.</p>
-      <p>klaussy is a small operation, so a reply can take a day or two.</p>
-      <p>For security issues, see the <a href="security.html">security page</a> instead.</p>
-
-      <h2>Quick answers (Klaussy Loop &amp; klaussy review)</h2>
-
-      <h3>Change the agent or API key</h3>
-      <p>Sign in at <a href="https://app.klaussy.com" target="_blank" rel="noopener">app.klaussy.com</a> and update your settings. Only the account owner or an organization admin can change them.</p>
-
-      <h3>Start a Klaussy Loop run</h3>
-      <p>Connect your GitHub, GitLab, Bitbucket, or Azure DevOps repository at <a href="https://app.klaussy.com/?app=loop" target="_blank" rel="noopener">app.klaussy.com</a>, hand Loop an issue, and approve the generated plan. Loop builds on a branch, runs tests and QA captures, and opens a pull or merge request.</p>
-      <!-- iOS/macOS QA date: also in index.html; update both, and drop both once it ships. -->
-      <p>QA takes screenshots and recordings of web, Electron and Android apps. Loop runs on iOS and native macOS apps too, but QA can&rsquo;t take screenshots or screen recordings of them yet, so it runs their tests and keeps the terminal output as evidence instead. Screenshot and recording support for iOS and macOS is coming November 26, 2026.</p>
-
-      <h3>Ask for a review</h3>
-      <p>Comment <code>/klaussy review</code> on the pull request. You need write access to the repository.</p>
-
-      <h3>Cancel a running review</h3>
-      <p>Click the <strong>Cancel review</strong> button on the klaussy check, or comment <code>/klaussy cancel</code> on the pull request.</p>
-
-      <h3>Review modes</h3>
-      <p>Pick a mode in app.klaussy.com:</p>
-      <ul>
-        <li><strong>Automatic:</strong> klaussy reviews pull requests without being asked.</li>
-        <li><strong>On request:</strong> klaussy only reviews when someone comments <code>/klaussy review</code>.</li>
-        <li><strong>Every push:</strong> klaussy reviews again each time new commits are pushed.</li>
-      </ul>
-
-      <h3>Skip a pull request</h3>
-      <p>Add the <code>no-review</code> label to the pull request.</p>
-
-      <h3>"Credential rejected"</h3>
-      <p>Your AI provider turned down the key you gave klaussy. It may be wrong, revoked or expired. Add a working key in app.klaussy.com.</p>
-
-      <h3>"Out of credits"</h3>
-      <p>Your AI provider account has run out of credit or quota. Add credit or raise the limit with your provider, then run the review or Loop task again.</p>
-
-      <h3>A free review or Loop run didn't start</h3>
-      <p>On Free, check whether you've used this month's allowance in app.klaussy.com. If you haven't, the overall limit everyone on Free shares has been reached: reviews start again the next day and Loop runs on the 1st of the month. A paid plan isn't affected by it. See <a href="#plans">Plans &amp; Licensing</a>.</p>
-
-      <h3 id="plans">Plans &amp; Licensing</h3>
-      <p><strong>klaussy review:</strong> Free covers 20 public-repository and 10 private-repository reviews a month, up to 10 a day. Personal is $19 a month for a personal account, with up to 500 reviews a month and 100 a day. Pro is $29 a month, with up to 1,000 reviews a month and 200 a day. Team is $49 a month, with up to 2,000 reviews a month and 500 a day. Pro and Team take any number of members, and individuals can choose them too. <strong>Klaussy Loop:</strong> every Loop plan includes its klaussy review plan. Free Loop has 10 runs a month. Personal + Loop is $39 a month with 40 runs, Pro + Loop is $79 with 110, and Team + Loop is $149 with 240. Only Team + Loop keeps going past its runs, at $1 a run; the other plans start again the next month. Each account runs up to 3 Loop runs at once, and the rest wait their turn. Set it up at <a href="https://app.klaussy.com/?app=loop" target="_blank" rel="noopener">app.klaussy.com</a>. If you subscribed before November 10, 2026, you keep your plan's price. Need higher limits or invoicing? <a href="mailto:stephanie@klaussy.com">Ask about Enterprise</a>.</p>
-      <p>Free reviews and Free Loop runs each have an overall limit shared by everyone on Free: a daily one for reviews and a monthly one for Loop runs. When one is reached, free reviews or runs pause until the next day or month, even if your own allowance isn't used up. Paid plans aren't affected.</p>
-      <p><strong>Klaussy Desktop &amp; klaussy-agents:</strong> Klaussy Desktop is source-available under the <a href="https://github.com/steph-dove/klaussy-desktop/blob/main/LICENSE" target="_blank" rel="noopener">Sustainable Use License (SUL 1.0)</a> (free for personal use, development, and internal business use), and <a href="https://github.com/steph-dove/klaussy-agents" target="_blank" rel="noopener">klaussy-agents</a> is source-available under the <a href="https://github.com/steph-dove/klaussy-agents/blob/main/LICENSE" target="_blank" rel="noopener">Functional Source License (FSL-1.1-MIT)</a>.</p>
-
-      <h3>Cancel your plan</h3>
-      <p>Open the Stripe customer portal from app.klaussy.com and cancel there. If you're on the free trial, cancel before it ends and you won't be charged.</p>
-
-      <h3>Uninstall or disconnect</h3>
-      <p>For <strong>klaussy review</strong> on GitHub, go to your account or organization settings, open <strong>Installed GitHub Apps</strong>, choose klaussy review and uninstall it. For <strong>Klaussy Loop</strong> or other forges, disconnect your forge access in <a href="https://app.klaussy.com" target="_blank" rel="noopener">app.klaussy.com</a> or your forge's settings. Uninstalling deletes your stored AI credential. If you're on a paid plan, cancel it as well.</p>
-
-    </div>
-  </article>
-</main>
-
-<footer class="footer">
-  <div class="container footer-inner">
-    <div class="footer-brand">
-      <img class="brand-mark" src="brand-mark.png" alt="" />
-      <span>Klaussy</span>
-    </div>
-    <nav class="footer-links">
-      <a href="https://github.com/steph-dove/klaussy-desktop-feedback/issues/new/choose" target="_blank" rel="noopener">Feedback</a>
-      <a href="privacy.html">Privacy</a>
-      <a href="eula.html">EULA</a>
-      <a href="terms.html">Terms</a>
-      <a href="support.html">Support</a>
-      <a href="security.html">Security</a>
-    </nav>
-    <p class="footer-copy">© 2026 Dovatech LLC. All rights reserved.</p>
-  </div>
-</footer>
-
+  <p>Klaussy is now Maussian. Continue to <a href="https://maussian.ai/support.html">https://maussian.ai/support.html</a>.</p>
 </body>
 </html>
